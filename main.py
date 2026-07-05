@@ -11,6 +11,12 @@ import os
 app = FastAPI()
 
 # =========================
+# Zeabur 網址
+# =========================
+
+BASE_URL = "https://20260705fastapitest.zeabur.app"
+
+# =========================
 # 建立 static 資料夾
 # =========================
 
@@ -74,7 +80,7 @@ def create_map(
 
     plt.close()
 
-    return f"/static/{file_name}"
+    return f"{BASE_URL}/static/{file_name}"
 
 # =========================
 # 首頁
